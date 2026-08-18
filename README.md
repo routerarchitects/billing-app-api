@@ -1,3 +1,30 @@
+# Mango Cloud Billing API
+Mango Cloud Billing API is the billing backend used by
+[Mango Cloud](https://www.mangowifi.cloud/), Router Architects'
+open-source managed Wi-Fi and connectivity operations platform.
+
+The service is based on the open-source Lago billing platform and is
+integrated into Mango Cloud to support provider billing and subscription
+workflows.
+
+## Role in Mango Cloud
+
+This service provides the billing backend for
+[Mango Cloud](https://www.mangowifi.cloud/).
+
+Within Mango Cloud, the billing layer supports service-provider workflows
+such as:
+
+- Subscription and plan management
+- Usage-based and recurring billing
+- Customer and subscriber billing records
+- Invoice generation
+- Service lifecycle and billing-state integration
+- Integration with Mango Cloud subscriber and OSS/BSS workflows
+
+The billing service connects the managed connectivity platform with the
+commercial workflows ISPs and MSPs use to sell and operate services.
+
 # Lago API
 
 Lago is an open-source Stripe Billing alternative.
