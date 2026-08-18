@@ -25,8 +25,17 @@ such as:
 The billing service connects the managed connectivity platform with the
 commercial workflows ISPs and MSPs use to sell and operate services.
 
-# Lago API
+## Upstream Project
 
+This service is based on [Lago](https://github.com/getlago/lago), an
+open-source billing platform supporting usage-based and subscription billing.
+
+Router Architects integrates and extends the billing service as part of
+Mango Cloud's OSS/BSS and service-provider workflows.
+
+For upstream Lago documentation, refer to the Lago project documentation.
+
+# Lago API
 Lago is an open-source Stripe Billing alternative.
 
 This library will allow you to build an entire billing logic from scratch, even the most complex one. Lago is a real-time event-based library made for usage-based billing, subscription-based billing, and all the nuances of pricing in between.
